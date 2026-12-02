@@ -2333,6 +2333,9 @@ html[data-theme='dark'] .rhdr {
 }
 .rstep {
   position: relative;
+  /* iOS Safari only delivers taps to non-button elements that look clickable. */
+  cursor: pointer;
+  touch-action: manipulation;
   background: var(--tile);
   border: 1px solid var(--line);
   border-radius: var(--r-lg);
@@ -2455,6 +2458,8 @@ html[data-theme='dark'] .rstep--done {
 }
 .rcheck {
   flex: none;
+  cursor: pointer;
+  touch-action: manipulation;
   width: 30px;
   height: 30px;
   border-radius: 10px;
