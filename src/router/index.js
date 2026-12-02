@@ -1,4 +1,4 @@
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHashHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import i18n from '@/i18n'
 import { navStart, navDone } from '@/composables/useNavProgress'
@@ -12,7 +12,7 @@ import { detectDeviceLocale } from '@/utils/app-locale'
 import { checkVersionGuardOnStartup } from '@/db/version-guard'
 
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history: createWebHashHistory(import.meta.env.BASE_URL),
   // Sans ceci, un écran quitté « scrollé » transmet son scrollY au suivant (vue-router ne
   // remet PAS en haut par défaut) : AppHeader étant sticky sans respiration au-dessus du
   // 1er contenu sur certains écrans (ex. NeedleGaugeView), ce scrollY hérité collait

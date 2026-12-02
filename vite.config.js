@@ -6,6 +6,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: './',
   plugins: [
     vue(),
     vueDevTools(),
@@ -25,5 +26,6 @@ export default defineConfig({
     // marge sous ce cas reproduit ; `minSdkVersion` (android/variables.gradle)
     // vaut 24 (Android 7.0) mais aucun test n'a été fait en dessous d'API 28.
     target: 'chrome58',
+    assetsInlineLimit: 50 * 1024 * 1024,
   },
 })

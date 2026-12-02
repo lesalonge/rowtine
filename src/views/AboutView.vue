@@ -1,4 +1,5 @@
 <script setup>
+const baseUrl = import.meta.env.BASE_URL
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import AppHeader from '@/components/AppHeader.vue'
@@ -53,7 +54,7 @@ function note(text) {
            un lecteur d'écran le dirait deux fois. -->
       <img
         class="hero__logo"
-        src="/logo/rowtine-192.webp"
+        :src="baseUrl + 'logo/rowtine-192.webp'"
         alt=""
         aria-hidden="true"
         width="64"

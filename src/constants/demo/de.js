@@ -10,7 +10,7 @@ import { c, ROW, NOTE, REP, CHART, chartRounds } from './dsl'
 const CHART_TORSADE = {
   rows: 24,
   cols: 8,
-  img: '/demo/torsade-chart.svg',
+  img: import.meta.env.BASE_URL + 'demo/torsade-chart.svg',
   repeat: '8 M × 24 Reihen',
   readDir: 'rtl',
 }
